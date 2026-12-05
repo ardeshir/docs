@@ -6,7 +6,7 @@
 > **Repository:** [github.com/univrs/dol](https://github.com/univrs/dol)
 
 > **Current status (November 2026).** This page is a historical checkpoint written at v0.4.0. The latest release is
-> **DOL 0.8.2** (crates.io, 2026-11-20). "DOL 2.0" is a historical *language-generation label* (DOL + functions,
+> **DOL 0.8.3** (2026-12-04). "DOL 2.0" is a historical *language-generation label* (DOL + functions,
 > pattern matching, control flow, meta-programming), **not a version number**. No DOL 2.0 specification document
 > exists; the de facto spec is `src/lexer.rs` + `src/parser.rs` at v0.8.2 plus `CHANGELOG.md`. Current syntax is
 > the v0.8 "Clarity" set (`gen`/`rule`/`evo`/`docs`, lowercase Rust-style types); old forms still parse with
@@ -31,7 +31,7 @@ Design Ontology Language (DOL) 2.0 represents a major evolution from the specifi
 | Q4: Stage2 Self-Hosting | ❌ Not real: `stage1/` contains only a `Cargo.toml`, `stage2/` does not exist | v0.2.3 "Stage2" | — |
 | HIR Architecture | ✅ Complete | v0.3.0 "Pragmatic Evolution" | 466 passing |
 | HIR + WASM pipeline | ✅ HIR and a direct WASM backend exist. MLIR is not in the pipeline; the WASM backend does not use HIR | v0.4.0 "HIR Complete" | 1,156 passing |
-| **Latest release (Nov 2026)** | **0.8.2** — Spirit Hosting H0: DOL-compiled Spirits link and run in the VUDO VM | **2026-11-20** | **2,512** |
+| **Latest release (Dec 2026)** | **0.8.3** — recv/lambdas/collections/HIR->WASM/loops/strings; builds on Spirit Hosting H0: DOL-compiled Spirits link and run in the VUDO VM | **2026-11-20** | **2,512** |
 
 ---
 

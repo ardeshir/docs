@@ -1,6 +1,6 @@
 # DOL: Design Ontology Language
 
-**Syntax: v0.8 "Clarity" · Latest toolchain release: 0.8.2 (2026-11-20)**
+**Syntax: v0.8 "Clarity" · Latest toolchain release: 0.8.3 (2026-12-04)**
 
 > **Status.** This page is a language guide, not a formal specification: no formal spec exists for the current language (`docs/grammar.ebnf` in the DOL repo is frozen at v0.0.1). The de facto reference is the lexer and parser of the `dol` crate (0.8.2) plus its CHANGELOG. "DOL 2.0" is a historical label for the language generation with expressions and functions; it is not a version number.
 
@@ -468,7 +468,7 @@ DOL embodies several core principles:
 
 ## Next Steps
 
-The latest release is **0.8.2** (2026-11-20), "Spirit Hosting H0": DOL-compiled Spirits now link and run in the VUDO VM. Bodiless `sex fun host_*` declarations import from WASM module `vudo` with the VM linker's exact signatures (15 host functions); an unknown or mis-typed host function is a compile error, and `string` arguments lower to `(ptr, len)`:
+The latest release is **0.8.3** (2026-12-04), building on "Spirit Hosting H0": DOL-compiled Spirits now link and run, with host_network_recv (#58), lambdas (#57), collections (#56), the HIR->WASM emitter (#54), loops (#53) and strings (#50) in the VUDO VM. Bodiless `sex fun host_*` declarations import from WASM module `vudo` with the VM linker's exact signatures (15 host functions); an unknown or mis-typed host function is a compile error, and `string` arguments lower to `(ptr, len)`:
 
 ```dol
 sex fun host_log(level: i64, msg: string) -> i64

@@ -6,7 +6,7 @@
 > - **No MLIR in the shipped pipeline.** At DOL 0.8.2, `src/mlir` is a feature-gated stub that does not build without
 >   MLIR headers and is not in CI. WASM is produced by a direct WASM backend that works from the AST (HIR is kept for
 >   diagnostics only) and covers a subset of the language.
-> - **Current state:** the latest release is DOL **0.8.2** (2026-11-20). In 0.8.2 ("Spirit Hosting H0") DOL-compiled
+> - **Current state:** the latest release is DOL **0.8.3** (2026-12-04). In 0.8.2 ("Spirit Hosting H0") DOL-compiled
 >   Spirits link and run in the VUDO VM: bodiless `sex fun host_*` declarations import from module `vudo` with the
 >   VM linker's exact signatures (15 host functions), and `univrs/vudo` CI compiles DOL → WASM and runs it in the VM.
 > - Nothing here is production-ready; the "production-ready" message below has been removed.

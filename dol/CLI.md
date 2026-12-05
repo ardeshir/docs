@@ -3,7 +3,7 @@
 > **Version:** 1.1.0
 > **Status:** Design specification — **mostly Planned, not implemented**. See *Implementation Status* below.
 > **Date:** January 2026 (status section verified 2026-11-20)
-> **DOL Syntax:** v0.8 "Clarity" (toolchain: DOL 0.8.2)
+> **DOL Syntax:** v0.8 "Clarity" (toolchain: DOL 0.8.3)
 
 -----
 

@@ -22,6 +22,7 @@
 * [DOL Roadmap Checkpoint ("DOL 2.0", historical)](vudo/dol2.0_roadmap_checkpoint.md)
 * [Runtime Architecture & Composition](vudo/DOLRAC.md)
 * [Meta-Programming Architecture](architecture/metaprogramming.md)
+* [v0.8.3 Release Notes](releases/v0.8.3.md) - Spirit Hosting - receive, lambdas, lists
 * [v0.8.2 Release Notes](releases/v0.8.2.md) - Spirit Hosting H0 - VUDO host ABI
 * [v0.8.0 Release Notes](releases/v0.8.0.md) - "Clarity" - Modernized Syntax
 * [v0.7.2 Release Notes](releases/v0.7.2.md) - Visibility & GDL
