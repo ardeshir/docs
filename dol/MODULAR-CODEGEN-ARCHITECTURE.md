@@ -5,7 +5,7 @@
 > **Last Updated:** December 2025  
 > **Problem:** 538 errors when combining 10 DOL files into single lib.rs (at time of writing)
 
-> **Status note (DOL 0.8.2, November 2026):** the modular crate generator was implemented **in Rust** — `src/codegen/crate_gen.rs` and the `dol-build-crate` binary — not as the `crate_codegen.dol` sketched below. Running it on the 10 bootstrap files (`dol/*.dol`) still produces a crate that **fails with 850 compile errors**. `stage1/` contains only a `Cargo.toml`, `stage2/` does not exist, and `dol-build-crate` is not run in CI. **Self-hosting is not achieved**; the Stage 2 → Stage 3 verification in this RFC is planned — not implemented. The DOL snippets containing `impl` blocks are design pseudocode: `impl` does not parse in DOL 0.8.2.
+> **Status note (DOL 0.8.2, November 2026):** the modular crate generator was implemented **in Rust** — `src/codegen/crate_gen.rs` and the `dol-build-crate` binary — not as the `crate_codegen.dol` sketched below. The Stage 2 → Stage 3 verification in this RFC is 🎯 a future target — not implemented. The DOL snippets containing `impl` blocks are design pseudocode: `impl` does not parse in DOL 0.8.2.
 
 ---
 

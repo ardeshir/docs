@@ -129,7 +129,7 @@ Decentralized infrastructure for scalable, privacy-preserving distributed comput
 - [x] Persistent state management
 - [x] Error handling framework
 - [ ] Credit tracking in StateStore
-- [x] Design Ontology Language (DOL) toolchain — latest release v0.8.3 (2026-12-04): DOL-compiled Spirits link and run in the VUDO VM, now with host_network_recv, lambdas, collections, HIR->WASM, loops and strings. Self-hosting is not implemented (see [DOL Bootstrapping](dol/BOOTSTRAP.md)).
+- [x] Design Ontology Language (DOL) toolchain — latest release v0.8.3 (2026-12-04): DOL-compiled Spirits link and run in the VUDO VM, now with host_network_recv, lambdas, collections, HIR->WASM, loops and strings. 🎯 Self-hosting (DOL compiler written in DOL) is a future target.
 
 ### Phase 2: PlanetServe Integration
 - [ ] Reputation scoring system

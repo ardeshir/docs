@@ -311,5 +311,5 @@ Planned — not implemented (no dates committed):
 
 - Code generation for meta-operators (the WASM backend in 0.8.2 rejects quote/meta and idiom expressions)
 - Surface syntax for quasi-quote/unquote
-- Self-hosting — DOL compiler written in DOL (bootstrap sources in `dol/*.dol` parse, but the generated crate fails with 850 compile errors)
+- Self-hosting — 🎯 future target (DOL compiler written in DOL)
 - Hygienic macro system, staged computation

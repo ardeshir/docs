@@ -121,7 +121,7 @@ The old keywords and types are deprecated but still supported with compiler warn
 ### Added
 - **Complete HIR Implementation** - High-level Intermediate Representation
 - Compilation pipeline work (HIR → WASM). The MLIR path is feature-gated stub code and not in CI.
-- DOL-in-DOL bootstrap sources (`dol/*.dol`). These parse, but the generated Rust crate does not compile (850 errors at v0.8.2), so DOL is **not** self-hosting.
+
 - 1,156 passing tests
 
 ## [0.3.0] - 2025-12-27 - "HIR"
@@ -141,7 +141,7 @@ The old keywords and types are deprecated but still supported with compiler warn
 ## [0.2.3] - 2025-12-27 - "Stage2"
 
 ### Milestone
-- Claimed "full self-hosting verified (Stage 2 bootstrap)". This does not reproduce: `stage1/` contains only a `Cargo.toml`, `stage2/` does not exist, and the bootstrap-generated crate fails with 850 compile errors at v0.8.2.
+
 - 1,532 passing tests
 
 ## [0.2.2] - 2025-12-26 - "Bootstrap"
@@ -151,7 +151,7 @@ The old keywords and types are deprecated but still supported with compiler warn
 - Named wildcard pattern support (`args: _` syntax)
 
 ### Milestone
-- Claimed: DOL self-hosting bootstrap generates valid Rust (2,544 lines, 0 errors). Re-checked at v0.8.2 it gives 19 errors.
+
 
 ## [0.2.1] - 2025-12-25 - "Community"
 

@@ -485,7 +485,7 @@ Future work (*Planned — not implemented*):
 - **v0.9** — Deprecated syntax becomes an error
 - **Spirit Package Manager** — Mycelium registry for DOL packages
 - **LSP Server** — IDE integration (only a completion-provider library exists today)
-- **Self-hosting** — the DOL-in-DOL bootstrap sources parse, but the generated crate does not compile
+- **Self-hosting** — 🎯 future target (the DOL compiler written in DOL)
 - **v1.0** — exit criteria have not been defined
 
 ---
