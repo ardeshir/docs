@@ -27,8 +27,8 @@ Design Ontology Language (DOL) 2.0 represents a major evolution from the specifi
 | Q1: Lexer + Parser + TypeChecker + Codegen | ✅ Complete | v0.1.0 "Genesis" | 631 passing |
 | Q2: Meta-Programming | ✅ Complete | v0.2.0 "Meta-Programming" | 590 passing |
 | Q3: MCP Server | ✅ MCP server (`dol-mcp`). MLIR codegen is a feature-gated stub, not in CI | v0.2.1 | 700+ passing |
-| Q4: Self-Hosting Bootstrap | ❌ Not reproducible: the crate generated from the `dol/*.dol` bootstrap sources fails with 850 compile errors | v0.2.2 "Bootstrap" | 741+ passing |
-| Q4: Stage2 Self-Hosting | ❌ Not real: `stage1/` contains only a `Cargo.toml`, `stage2/` does not exist | v0.2.3 "Stage2" | — |
+| 🎯 Future target | DOL compiler written in DOL | — | — |
+| 🎯 Future target | Stage 2 bootstrap (generated DOL compiler compiles DOL) | — | — |
 | HIR Architecture | ✅ Complete | v0.3.0 "Pragmatic Evolution" | 466 passing |
 | HIR + WASM pipeline | ✅ HIR and a direct WASM backend exist. MLIR is not in the pipeline; the WASM backend does not use HIR | v0.4.0 "HIR Complete" | 1,156 passing |
 | **Latest release (Dec 2026)** | **0.8.3** — recv/lambdas/collections/HIR->WASM/loops/strings; builds on Spirit Hosting H0: DOL-compiled Spirits link and run in the VUDO VM | **2026-11-20** | **2,512** |
@@ -120,7 +120,7 @@ gen Calculator {
 | Meta-programming | ❌ | ✅ `'` `!` `#` `?` |
 | Compiles to Rust | ❌ | ✅ |
 | Compiles to WASM | ❌ | ✅ Beta, language subset (direct WASM backend; VUDO host ABI since 0.8.2) |
-| Self-hosting | ❌ | ❌ Planned — not implemented |
+| Self-hosting | ❌ | 🎯 Future target |
 
 ---
 
@@ -675,9 +675,7 @@ DOL 2.0 maintains the **dual vocabulary** system for developer and creator audie
 | | - MLIR Codegen | ❌ Stub: feature-gated, does not build without MLIR headers, not in CI |
 | | - WASM Backend | ✅ Beta: direct WASM backend covering a language subset |
 | | - MCP Integration | ✅ Complete |
-| Q4 | Self-Hosting | ❌ Planned — not implemented |
-| | - DOL compiles DOL | ❌ Not real: the crate generated from the bootstrap sources fails with 850 compile errors |
-| | - Bootstrap compiler | ❌ `stage1/` contains only a `Cargo.toml`; `stage2/` does not exist |
+| Q4 | 🎯 Self-hosting (DOL compiler written in DOL) | Future target — not implemented |
 
 ### Year 2: Manifestation — "The machine that runs Spirits"
 
@@ -704,7 +702,7 @@ All Planned — not implemented.
 1. ✅ **H0 "toolchain truth"** (DOL 0.8.2): bodiless `sex fun host_*` declarations import from WASM module `vudo` with the VUDO VM linker's exact signatures (15 host functions, `src/wasm/host_abi.rs`).
 2. ⏳ **H1+**: Spirit lifecycle and fuel limits, in progress in `univrs-vudo` / `univrs-network` (not yet documented in the dol repo).
 3. ⏳ **v0.9**: legacy keywords and PascalCase types become errors (planned).
-4. Self-hosting, package registry, LSP server: Planned — not implemented.
+4. 🎯 Self-hosting (DOL compiler written in DOL): future target. Package registry, LSP server: planned — not implemented.
 5. 1.0: exit criteria not yet defined.
 
 ---
